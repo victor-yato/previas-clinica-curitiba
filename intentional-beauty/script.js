@@ -1,12 +1,12 @@
 /* ============================================================
-   Elóvia Clinic — interações
+   Intentional Beauty — interações
    ------------------------------------------------------------
    Para personalizar por cliente, altere apenas CONFIG abaixo
    (sobrescrito automaticamente pelo gerador a partir de clientes/<slug>.json).
    ============================================================ */
 
 const CONFIG = {
-  whatsapp: "5541992252552", // número com DDI + DDD, só dígitos
+  whatsapp: "5541999579936", // número com DDI + DDD, só dígitos
   previewBadge: true,        // false = esconde o selo "Prévia demonstrativa"
 };
 
